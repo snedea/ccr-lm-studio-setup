@@ -1,0 +1,4 @@
+theme: jekyll-theme-cayman
+title: Claude Code on Local LLMs
+description: Run Claude Code against local models on Apple Silicon via LM Studio + Claude Code Router.
+show_downloads: false
